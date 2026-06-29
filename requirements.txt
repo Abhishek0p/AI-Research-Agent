@@ -1,0 +1,33 @@
+# Core dependencies
+langgraph>=0.4.0
+langchain>=0.3.0
+langchain-google-genai>=2.1.0
+langchain-tavily>=0.1.0
+langchain-community>=0.3.0
+
+# LLM & Tools
+google-generativeai>=0.8.0
+tavily-python>=0.5.0
+wikipedia>=1.4.0
+arxiv>=2.1.0
+
+# Structured output
+pydantic>=2.7.0
+
+# Memory
+langgraph-checkpoint-sqlite>=2.0.0
+
+# UI
+streamlit>=1.40.0
+
+# Evaluation & Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.0
+pandas>=2.2.0
+
+# Report generation
+markdown2>=2.5.0
+
+# Utilities
+python-dotenv>=1.0.0
+rich>=13.7.0

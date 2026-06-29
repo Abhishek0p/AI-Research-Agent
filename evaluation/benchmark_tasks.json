@@ -1,0 +1,359 @@
+{
+  "metadata": {
+    "description": "Benchmark dataset of 50 research tasks across multiple domains",
+    "version": "1.0",
+    "domains": ["technology", "science", "health", "economics", "environment", "history", "society", "space", "ai_ml", "energy"]
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "query": "What are the latest breakthroughs in quantum computing and when will quantum computers surpass classical ones?",
+      "domain": "technology",
+      "difficulty": "hard",
+      "expected_topics": ["quantum supremacy", "qubit types", "error correction", "IBM", "Google", "timeline predictions"]
+    },
+    {
+      "id": 2,
+      "query": "How is CRISPR gene editing being used in medicine and what are the ethical concerns?",
+      "domain": "science",
+      "difficulty": "medium",
+      "expected_topics": ["CRISPR-Cas9", "gene therapy", "clinical trials", "ethical debates", "regulations"]
+    },
+    {
+      "id": 3,
+      "query": "What is the current state of nuclear fusion research and how close are we to commercial fusion energy?",
+      "domain": "energy",
+      "difficulty": "hard",
+      "expected_topics": ["ITER", "NIF", "tokamak", "net energy gain", "commercial timeline", "private companies"]
+    },
+    {
+      "id": 4,
+      "query": "How are large language models impacting education and what are the challenges?",
+      "domain": "ai_ml",
+      "difficulty": "medium",
+      "expected_topics": ["ChatGPT in education", "plagiarism", "personalized learning", "teacher perspectives", "policy responses"]
+    },
+    {
+      "id": 5,
+      "query": "What are the health effects of microplastics on the human body?",
+      "domain": "health",
+      "difficulty": "medium",
+      "expected_topics": ["microplastic sources", "human exposure", "health risks", "research studies", "regulatory actions"]
+    },
+    {
+      "id": 6,
+      "query": "Compare the economic models of universal basic income experiments around the world",
+      "domain": "economics",
+      "difficulty": "hard",
+      "expected_topics": ["Finland experiment", "Kenya GiveDirectly", "Stockton SEED", "cost analysis", "outcomes"]
+    },
+    {
+      "id": 7,
+      "query": "What are the major causes and solutions for the global biodiversity crisis?",
+      "domain": "environment",
+      "difficulty": "medium",
+      "expected_topics": ["habitat loss", "climate change", "species extinction rates", "conservation efforts", "30x30 initiative"]
+    },
+    {
+      "id": 8,
+      "query": "How did the Silk Road trade routes shape the development of civilizations?",
+      "domain": "history",
+      "difficulty": "medium",
+      "expected_topics": ["trade goods", "cultural exchange", "disease spread", "technological transfer", "key cities"]
+    },
+    {
+      "id": 9,
+      "query": "What are the latest developments in solid-state battery technology for electric vehicles?",
+      "domain": "technology",
+      "difficulty": "medium",
+      "expected_topics": ["solid-state vs lithium-ion", "Toyota", "QuantumScape", "energy density", "manufacturing challenges"]
+    },
+    {
+      "id": 10,
+      "query": "How is artificial intelligence being used in drug discovery and development?",
+      "domain": "ai_ml",
+      "difficulty": "medium",
+      "expected_topics": ["AlphaFold", "molecule design", "clinical trial optimization", "FDA approvals", "pharma partnerships"]
+    },
+    {
+      "id": 11,
+      "query": "What are the psychological effects of social media on teenagers?",
+      "domain": "society",
+      "difficulty": "medium",
+      "expected_topics": ["mental health", "addiction", "cyberbullying", "body image", "screen time research", "policy proposals"]
+    },
+    {
+      "id": 12,
+      "query": "What are the current plans and technologies for Mars colonization?",
+      "domain": "space",
+      "difficulty": "hard",
+      "expected_topics": ["SpaceX Starship", "NASA Artemis", "life support", "radiation", "terraforming", "timeline"]
+    },
+    {
+      "id": 13,
+      "query": "How does blockchain technology work beyond cryptocurrency applications?",
+      "domain": "technology",
+      "difficulty": "medium",
+      "expected_topics": ["supply chain", "digital identity", "smart contracts", "healthcare records", "voting systems"]
+    },
+    {
+      "id": 14,
+      "query": "What are the causes and potential solutions for antibiotic resistance?",
+      "domain": "health",
+      "difficulty": "medium",
+      "expected_topics": ["overuse of antibiotics", "superbugs", "MRSA", "new antibiotics", "phage therapy", "WHO response"]
+    },
+    {
+      "id": 15,
+      "query": "How is climate change affecting global food security and agriculture?",
+      "domain": "environment",
+      "difficulty": "hard",
+      "expected_topics": ["crop yields", "water scarcity", "extreme weather", "food prices", "adaptation strategies"]
+    },
+    {
+      "id": 16,
+      "query": "What are the implications of deepfake technology for society and democracy?",
+      "domain": "ai_ml",
+      "difficulty": "medium",
+      "expected_topics": ["election manipulation", "misinformation", "detection methods", "legal frameworks", "media literacy"]
+    },
+    {
+      "id": 17,
+      "query": "Compare renewable energy adoption rates and policies across G7 nations",
+      "domain": "energy",
+      "difficulty": "hard",
+      "expected_topics": ["solar", "wind", "policy incentives", "investment data", "carbon targets", "country comparison"]
+    },
+    {
+      "id": 18,
+      "query": "What are the neurological mechanisms behind Alzheimer's disease and current treatment approaches?",
+      "domain": "health",
+      "difficulty": "hard",
+      "expected_topics": ["amyloid plaques", "tau proteins", "genetic factors", "drug treatments", "clinical trials", "prevention"]
+    },
+    {
+      "id": 19,
+      "query": "How has remote work changed urban planning and real estate markets?",
+      "domain": "society",
+      "difficulty": "medium",
+      "expected_topics": ["urban exodus", "suburban growth", "office vacancy", "co-working spaces", "city revenue impact"]
+    },
+    {
+      "id": 20,
+      "query": "What are the latest discoveries about dark matter and dark energy?",
+      "domain": "space",
+      "difficulty": "hard",
+      "expected_topics": ["WIMP", "gravitational lensing", "JWST observations", "expansion rate", "alternative theories"]
+    },
+    {
+      "id": 21,
+      "query": "How is 3D printing revolutionizing manufacturing and construction?",
+      "domain": "technology",
+      "difficulty": "medium",
+      "expected_topics": ["additive manufacturing", "construction 3D printing", "bioprinting", "cost reduction", "materials"]
+    },
+    {
+      "id": 22,
+      "query": "What are the economic impacts of aging populations in developed countries?",
+      "domain": "economics",
+      "difficulty": "medium",
+      "expected_topics": ["pension systems", "healthcare costs", "labor shortage", "immigration", "Japan", "Europe"]
+    },
+    {
+      "id": 23,
+      "query": "How do mRNA vaccines work and what diseases could they target next?",
+      "domain": "science",
+      "difficulty": "medium",
+      "expected_topics": ["mRNA mechanism", "COVID vaccines", "cancer vaccines", "flu", "malaria", "manufacturing"]
+    },
+    {
+      "id": 24,
+      "query": "What is the current state of autonomous vehicle technology and regulation?",
+      "domain": "technology",
+      "difficulty": "medium",
+      "expected_topics": ["Waymo", "Tesla FSD", "lidar vs cameras", "safety data", "regulation", "public acceptance"]
+    },
+    {
+      "id": 25,
+      "query": "How are ocean acidification and warming affecting marine ecosystems?",
+      "domain": "environment",
+      "difficulty": "medium",
+      "expected_topics": ["coral bleaching", "pH levels", "fisheries impact", "biodiversity loss", "carbon sinks"]
+    },
+    {
+      "id": 26,
+      "query": "What role does gut microbiome play in mental health?",
+      "domain": "health",
+      "difficulty": "hard",
+      "expected_topics": ["gut-brain axis", "serotonin production", "depression", "probiotics", "research studies"]
+    },
+    {
+      "id": 27,
+      "query": "How is edge computing transforming IoT and real-time data processing?",
+      "domain": "technology",
+      "difficulty": "medium",
+      "expected_topics": ["latency reduction", "5G integration", "smart cities", "autonomous vehicles", "industrial IoT"]
+    },
+    {
+      "id": 28,
+      "query": "What are the geopolitical implications of semiconductor chip manufacturing concentration?",
+      "domain": "economics",
+      "difficulty": "hard",
+      "expected_topics": ["TSMC", "CHIPS Act", "US-China rivalry", "supply chain risk", "fab construction", "national security"]
+    },
+    {
+      "id": 29,
+      "query": "How are indigenous knowledge systems contributing to modern conservation efforts?",
+      "domain": "environment",
+      "difficulty": "medium",
+      "expected_topics": ["traditional ecological knowledge", "fire management", "biodiversity", "land rights", "case studies"]
+    },
+    {
+      "id": 30,
+      "query": "What are the potential risks and benefits of brain-computer interfaces?",
+      "domain": "science",
+      "difficulty": "hard",
+      "expected_topics": ["Neuralink", "paralysis treatment", "privacy concerns", "cognitive enhancement", "FDA regulation"]
+    },
+    {
+      "id": 31,
+      "query": "How has the gig economy evolved and what are its effects on worker rights?",
+      "domain": "society",
+      "difficulty": "medium",
+      "expected_topics": ["Uber", "labor classification", "benefits", "legislation", "worker organizing", "platform economy"]
+    },
+    {
+      "id": 32,
+      "query": "What are the latest advances in space telescope technology after JWST?",
+      "domain": "space",
+      "difficulty": "medium",
+      "expected_topics": ["JWST discoveries", "Roman telescope", "Habitable Worlds Observatory", "exoplanet detection"]
+    },
+    {
+      "id": 33,
+      "query": "How is synthetic biology being used to create sustainable materials?",
+      "domain": "science",
+      "difficulty": "hard",
+      "expected_topics": ["bio-based plastics", "lab-grown materials", "spider silk", "mycelium", "fermentation", "companies"]
+    },
+    {
+      "id": 34,
+      "query": "What are the economic and social impacts of cryptocurrency adoption in developing nations?",
+      "domain": "economics",
+      "difficulty": "medium",
+      "expected_topics": ["El Salvador Bitcoin", "remittances", "financial inclusion", "volatility risks", "regulation"]
+    },
+    {
+      "id": 35,
+      "query": "How is precision agriculture using AI and drones to transform farming?",
+      "domain": "ai_ml",
+      "difficulty": "medium",
+      "expected_topics": ["crop monitoring", "yield prediction", "drone spraying", "soil analysis", "water optimization"]
+    },
+    {
+      "id": 36,
+      "query": "What are the health risks and benefits of intermittent fasting based on current research?",
+      "domain": "health",
+      "difficulty": "medium",
+      "expected_topics": ["autophagy", "weight loss", "metabolic health", "longevity", "contraindications", "clinical studies"]
+    },
+    {
+      "id": 37,
+      "query": "How are cities adapting their infrastructure to handle extreme weather events?",
+      "domain": "environment",
+      "difficulty": "medium",
+      "expected_topics": ["flood barriers", "green infrastructure", "heat islands", "resilient design", "case studies"]
+    },
+    {
+      "id": 38,
+      "query": "What is the current understanding of consciousness in neuroscience?",
+      "domain": "science",
+      "difficulty": "hard",
+      "expected_topics": ["integrated information theory", "global workspace theory", "neural correlates", "hard problem"]
+    },
+    {
+      "id": 39,
+      "query": "How is AI changing the creative industries - music, art, and film?",
+      "domain": "ai_ml",
+      "difficulty": "medium",
+      "expected_topics": ["generative AI art", "music composition", "deepfake actors", "copyright issues", "artist perspectives"]
+    },
+    {
+      "id": 40,
+      "query": "What are the challenges and progress in achieving global net-zero emissions by 2050?",
+      "domain": "energy",
+      "difficulty": "hard",
+      "expected_topics": ["Paris Agreement", "carbon capture", "renewable transition", "industry sectors", "financing gap"]
+    },
+    {
+      "id": 41,
+      "query": "How do different countries approach data privacy regulation and what are the effects?",
+      "domain": "society",
+      "difficulty": "medium",
+      "expected_topics": ["GDPR", "CCPA", "China data laws", "enforcement", "business impact", "user rights"]
+    },
+    {
+      "id": 42,
+      "query": "What are the latest findings about exoplanets and habitable worlds?",
+      "domain": "space",
+      "difficulty": "medium",
+      "expected_topics": ["habitable zone", "TRAPPIST-1", "atmospheric analysis", "biosignatures", "JWST findings"]
+    },
+    {
+      "id": 43,
+      "query": "How is nanotechnology being applied in cancer treatment?",
+      "domain": "health",
+      "difficulty": "hard",
+      "expected_topics": ["nanoparticle drug delivery", "targeted therapy", "imaging", "clinical trials", "side effects"]
+    },
+    {
+      "id": 44,
+      "query": "What are the implications of quantum encryption for cybersecurity?",
+      "domain": "technology",
+      "difficulty": "hard",
+      "expected_topics": ["quantum key distribution", "post-quantum cryptography", "NIST standards", "implementation challenges"]
+    },
+    {
+      "id": 45,
+      "query": "How is vertical farming addressing food production challenges in urban areas?",
+      "domain": "environment",
+      "difficulty": "medium",
+      "expected_topics": ["hydroponics", "energy usage", "crop types", "cost comparison", "companies", "scalability"]
+    },
+    {
+      "id": 46,
+      "query": "What are the psychological and sociological effects of living in a post-pandemic world?",
+      "domain": "society",
+      "difficulty": "medium",
+      "expected_topics": ["long COVID mental health", "social behavior changes", "trust in institutions", "work-life balance"]
+    },
+    {
+      "id": 47,
+      "query": "How is reinforcement learning being applied to robotics and real-world tasks?",
+      "domain": "ai_ml",
+      "difficulty": "hard",
+      "expected_topics": ["sim-to-real transfer", "manipulation tasks", "locomotion", "reward shaping", "safety", "companies"]
+    },
+    {
+      "id": 48,
+      "query": "What are the economic and environmental impacts of fast fashion?",
+      "domain": "economics",
+      "difficulty": "medium",
+      "expected_topics": ["textile waste", "water pollution", "labor conditions", "circular fashion", "consumer trends"]
+    },
+    {
+      "id": 49,
+      "query": "How is hydrogen energy technology developing and what are its prospects?",
+      "domain": "energy",
+      "difficulty": "medium",
+      "expected_topics": ["green hydrogen", "electrolysis", "fuel cells", "transport", "storage challenges", "cost trends"]
+    },
+    {
+      "id": 50,
+      "query": "What are the scientific explanations and remaining mysteries about black holes?",
+      "domain": "space",
+      "difficulty": "hard",
+      "expected_topics": ["event horizon", "Hawking radiation", "EHT images", "information paradox", "supermassive BH"]
+    }
+  ]
+}

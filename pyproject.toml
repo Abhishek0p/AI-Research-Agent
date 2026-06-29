@@ -1,0 +1,18 @@
+[project]
+name = "ai-research-agent"
+version = "1.0.0"
+description = "Autonomous AI Research Agent using LangGraph, Gemini, and Tavily Search"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name"}
+]
+keywords = ["ai", "research-agent", "langchain", "langgraph", "gemini", "tavily"]
+
+[project.scripts]
+research-agent = "main:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
