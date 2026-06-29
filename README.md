@@ -203,7 +203,7 @@ AI-research-agent/
 |----------|---------|-------------|
 | `GEMINI_API_KEY` | Required | Google Gemini API key |
 | `TAVILY_API_KEY` | Required | Tavily Search API key |
-| `GEMINI_MODEL` | `gemini-2.0-flash` | LLM model to use |
+| `GEMINI_MODEL` | `gemini-3.1-flash-lite` | LLM model to use |
 | `MAX_ITERATIONS` | `5` | Max research iterations per query |
 | `MAX_SEARCH_RESULTS` | `5` | Max results per search tool call |
 
